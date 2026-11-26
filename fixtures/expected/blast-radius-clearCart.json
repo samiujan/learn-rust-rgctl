@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "target": {
+    "id": "ab8a7ecb-6f37-5b59-968c-e3b7f9e5a2be",
+    "symbol": "CartService::clearCart",
+    "class_context": "CartService",
+    "file_path": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+    "language": "java",
+    "signature": "@Transactional",
+    "canonical_fqn": "CartService::clearCart"
+  },
+  "metrics": {
+    "score": 25.05,
+    "direct_callers_count": 1,
+    "impact_zone_size": 1
+  },
+  "topology": {
+    "scc_component_id": 1496,
+    "direct_callers": [
+      {
+        "id": "902d7d6b-4aaa-5cab-994b-485f8f10a762",
+        "fqn": "com.example.ecommerce.service.OrderService.checkout",
+        "file_path": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/OrderService.java"
+      }
+    ],
+    "impact_zone": [
+      {
+        "id": "902d7d6b-4aaa-5cab-994b-485f8f10a762",
+        "fqn": "com.example.ecommerce.service.OrderService.checkout",
+        "file_path": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/OrderService.java"
+      }
+    ]
+  },
+  "gatekeeping": {
+    "policy_status": "SKIPPED",
+    "violations": [],
+    "handoffs": []
+  }
+}

@@ -1,0 +1,9 @@
+[package]
+name = "rust-drills"
+version = "0.1.0"
+edition = "2021"
+description = "Failing tests for the rgctl field course. Make them pass."
+publish = false
+
+# Deliberately dependency-free so it always compiles offline.
+[dependencies]

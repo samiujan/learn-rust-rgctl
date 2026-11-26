@@ -1,0 +1,736 @@
+{
+  "schema_version": 2,
+  "language": "java",
+  "project": "ecommerce-java",
+  "graph": {
+    "severity": "required",
+    "min_functions": 30,
+    "min_calls_edges": 10,
+    "expected_relations": [
+      {
+        "edge": "calls",
+        "from": "binding_direct",
+        "to": "binding_helper",
+        "severity": "required"
+      }
+    ],
+    "forbidden_edges": [
+      {
+        "from": "binding_parameter",
+        "to": "binding_helper",
+        "edge_type": "calls"
+      },
+      {
+        "from": "binding_local",
+        "to": "binding_helper",
+        "edge_type": "calls"
+      }
+    ]
+  },
+  "symbols": {
+    "correctnessRoot": {
+      "match": {
+        "name": "correctnessRoot",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "correctnessRoot",
+        "canonical_fqn": "CorrectnessHarness::correctnessRoot",
+        "class_context": "CorrectnessHarness",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [
+        "correctnessMid"
+      ],
+      "exact_callers": [],
+      "blast": {
+        "exact_direct_callers": [],
+        "exact_impact_zone": [],
+        "min_score": 0.0
+      },
+      "ast": {
+        "must_call": [
+          "correctnessMid"
+        ],
+        "statements_contain": [
+          "int value = correctnessMid();",
+          "flag"
+        ],
+        "statement_kinds_any": [
+          "Declaration",
+          "Branch",
+          "Return"
+        ]
+      },
+      "cfg": {
+        "exact_block_count": 6,
+        "exact_edge_count": 5,
+        "exact_edge_kinds": [
+          "iffalse",
+          "iftrue",
+          "next",
+          "return",
+          "return"
+        ],
+        "statements_contain": [
+          "correctnessMid()"
+        ]
+      },
+      "pdg": {
+        "exact_data_deps": 2,
+        "exact_control_deps": 2,
+        "exact_node_count": 4,
+        "exact_node_kinds": [
+          "Branch",
+          "Declaration",
+          "Return",
+          "Return"
+        ],
+        "data_edges": [
+          {
+            "variable": "value"
+          }
+        ],
+        "node_labels_contain": [
+          "correctnessMid()",
+          "value * 2"
+        ]
+      },
+      "dom": {
+        "exact_block_count": 6,
+        "idom_contains": [
+          {
+            "block": 4,
+            "immediate_dominator": 3
+          },
+          {
+            "block": 2,
+            "immediate_dominator": 2
+          }
+        ]
+      }
+    },
+    "correctnessMid": {
+      "match": {
+        "name": "correctnessMid",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "correctnessMid",
+        "canonical_fqn": "CorrectnessHarness::correctnessMid",
+        "class_context": "CorrectnessHarness",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [
+        "correctnessLeaf"
+      ],
+      "exact_callers": [
+        "correctnessRoot"
+      ],
+      "blast": {
+        "exact_direct_callers": [
+          "correctnessRoot"
+        ],
+        "exact_impact_zone": [
+          "correctnessRoot"
+        ],
+        "min_score": 0.1
+      },
+      "ast": {
+        "must_call": [
+          "correctnessLeaf"
+        ],
+        "statements_contain": [
+          "return correctnessLeaf() + 1;"
+        ],
+        "exact_statement_kinds": [
+          "Return"
+        ]
+      },
+      "cfg": {
+        "exact_block_count": 2,
+        "exact_edge_count": 1,
+        "exact_edge_kinds": [
+          "return"
+        ],
+        "statements_contain": [
+          "correctnessLeaf()"
+        ]
+      },
+      "pdg": {
+        "exact_data_deps": 0,
+        "exact_control_deps": 0,
+        "exact_node_count": 1,
+        "exact_node_kinds": [
+          "Return"
+        ],
+        "node_labels_contain": [
+          "correctnessLeaf()"
+        ]
+      },
+      "dom": {
+        "exact_block_count": 2,
+        "exact_idom": [
+          {
+            "block": 0,
+            "immediate_dominator": 1
+          },
+          {
+            "block": 1,
+            "immediate_dominator": 1
+          }
+        ]
+      }
+    },
+    "correctnessLeaf": {
+      "match": {
+        "name": "correctnessLeaf",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "correctnessLeaf",
+        "canonical_fqn": "CorrectnessHarness::correctnessLeaf",
+        "class_context": "CorrectnessHarness",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [],
+      "exact_callers": [
+        "correctnessMid"
+      ],
+      "blast": {
+        "exact_direct_callers": [
+          "correctnessMid"
+        ],
+        "exact_impact_zone": [
+          "correctnessMid",
+          "correctnessRoot"
+        ],
+        "min_score": 0.1
+      },
+      "ast": {
+        "statements_contain": [
+          "return 42;"
+        ],
+        "exact_statement_kinds": [
+          "Return"
+        ]
+      },
+      "cfg": {
+        "exact_block_count": 2,
+        "exact_edge_count": 1,
+        "exact_edge_kinds": [
+          "return"
+        ]
+      },
+      "pdg": {
+        "exact_data_deps": 0,
+        "exact_control_deps": 0,
+        "exact_node_count": 1,
+        "exact_node_kinds": [
+          "Return"
+        ]
+      },
+      "dom": {
+        "exact_block_count": 2
+      }
+    },
+    "orderServiceCheckout": {
+      "match": {
+        "name": "checkout",
+        "class": "OrderService"
+      },
+      "severity": "required",
+      "note": "Domain edge that currently extracts correctly (OrderService \u2192 CartService.clearCart)",
+      "direct_callees": [
+        {
+          "name": "clearCart",
+          "class": "CartService",
+          "severity": "required"
+        }
+      ]
+    },
+    "cartServiceClearCart": {
+      "match": {
+        "name": "clearCart",
+        "class": "CartService"
+      },
+      "severity": "required",
+      "blast": {
+        "exact_direct_callers": [
+          "checkout",
+          "clearCart"
+        ],
+        "min_score": 0.1
+      }
+    },
+    "correctnessShared": {
+      "match": {
+        "name": "correctnessShared",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "correctnessShared",
+        "canonical_fqn": "CorrectnessHarness::correctnessShared",
+        "class_context": "CorrectnessHarness",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [],
+      "exact_callers": [
+        "correctnessLeft",
+        "correctnessRight"
+      ],
+      "blast": {
+        "exact_direct_callers": [
+          "correctnessLeft",
+          "correctnessRight"
+        ],
+        "exact_impact_zone": [
+          "correctnessLeft",
+          "correctnessRight",
+          "correctnessDiamond"
+        ],
+        "min_score": 0.1
+      }
+    },
+    "correctnessDiamond": {
+      "match": {
+        "name": "correctnessDiamond",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "correctnessDiamond",
+        "canonical_fqn": "CorrectnessHarness::correctnessDiamond",
+        "class_context": "CorrectnessHarness",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [
+        "correctnessLeft",
+        "correctnessRight"
+      ],
+      "exact_callers": [],
+      "blast": {
+        "exact_direct_callers": [],
+        "exact_impact_zone": []
+      }
+    },
+    "cfgShortCircuit": {
+      "match": {
+        "name": "cfgShortCircuit",
+        "class": "CfgFeatures"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "cfgShortCircuit",
+        "file_suffix": "CfgFeatures.java",
+        "language": "java",
+        "class_context": "CfgFeatures",
+        "canonical_fqn": "CfgFeatures::cfgShortCircuit"
+      },
+      "cfg": {
+        "min_blocks": 6,
+        "statements_contain": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    "cfgEnhancedFor": {
+      "match": {
+        "name": "cfgEnhancedFor",
+        "class": "CfgFeatures"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "cfgEnhancedFor",
+        "file_suffix": "CfgFeatures.java",
+        "language": "java",
+        "class_context": "CfgFeatures",
+        "canonical_fqn": "CfgFeatures::cfgEnhancedFor"
+      },
+      "cfg": {
+        "min_blocks": 4,
+        "statements_contain": [
+          "for-each"
+        ]
+      }
+    },
+    "cfgSwitchArrow": {
+      "match": {
+        "name": "cfgSwitchArrow",
+        "class": "CfgFeatures"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "cfgSwitchArrow",
+        "file_suffix": "CfgFeatures.java",
+        "language": "java",
+        "class_context": "CfgFeatures",
+        "canonical_fqn": "CfgFeatures::cfgSwitchArrow"
+      },
+      "cfg": {
+        "min_blocks": 5,
+        "statements_contain": [
+          "1"
+        ]
+      }
+    },
+    "cfgTryWithResources": {
+      "match": {
+        "name": "cfgTryWithResources",
+        "class": "CfgFeatures"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "cfgTryWithResources",
+        "file_suffix": "CfgFeatures.java",
+        "language": "java",
+        "class_context": "CfgFeatures",
+        "canonical_fqn": "CfgFeatures::cfgTryWithResources"
+      },
+      "cfg": {
+        "min_blocks": 3,
+        "statements_contain": [
+          "close()"
+        ]
+      }
+    },
+    "v2OverloadInt": {
+      "match": {
+        "name": "v2Overload",
+        "class": "V2OrderLedger",
+        "discriminator": "(int"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "v2Overload",
+        "discriminator": "(int",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [
+        "v2FreeHelper"
+      ]
+    },
+    "v2OverloadStr": {
+      "match": {
+        "name": "v2Overload",
+        "class": "V2OrderLedger",
+        "discriminator": "(String"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "v2Overload",
+        "discriminator": "(String",
+        "file_suffix": "CorrectnessHarness.java",
+        "language": "java"
+      },
+      "exact_callees": [
+        "v2StringTarget"
+      ]
+    },
+    "v2LedgerBalance": {
+      "match": {
+        "name": "balance",
+        "class": "V2OrderLedger"
+      },
+      "severity": "required",
+      "unique": true,
+      "exact_callees": [
+        "v2FreeHelper"
+      ],
+      "mutations": {
+        "type": "V2OrderLedger",
+        "must_contain": [
+          "applyAdjustment"
+        ],
+        "must_exclude": [
+          "correctnessLeaf"
+        ]
+      }
+    },
+    "v2AuditWeightImpl": {
+      "match": {
+        "name": "auditWeight",
+        "class": "V2OrderLedger",
+        "discriminator": "V2OrderLedger"
+      },
+      "severity": "required",
+      "unique": true,
+      "exact_callees": [
+        "balance"
+      ],
+      "mro": {
+        "extends": [
+          "V2BaseLedger"
+        ],
+        "implements": [
+          "V2AuditPolicy"
+        ],
+        "overrides": [
+          "auditWeight"
+        ]
+      }
+    },
+    "v2SliceFlowProbe": {
+      "match": {
+        "name": "v2SliceFlowProbe",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "slice": {
+        "file": "src/main/java/com/example/ecommerce/correctness/CorrectnessHarness.java",
+        "line": 67,
+        "variable": "finalOut",
+        "must_contain": [
+          "seedInput",
+          "stepVal"
+        ],
+        "must_exclude": [
+          "999"
+        ]
+      },
+      "flows": {
+        "file": "src/main/java/com/example/ecommerce/correctness/CorrectnessHarness.java",
+        "line": 65,
+        "variable": "stepVal",
+        "must_contain": [
+          "aliasVal",
+          "finalOut"
+        ]
+      }
+    },
+    "v2CloneExactA": {
+      "match": {
+        "name": "v2CloneExact",
+        "class": "V2CloneCarrierA"
+      },
+      "severity": "required",
+      "unique": true,
+      "clones": {
+        "mode": "exact",
+        "group_with": [
+          "v2CloneExact"
+        ],
+        "not_grouped_with": [
+          "correctnessLeaf"
+        ]
+      }
+    },
+    "v2CloneFragmentB": {
+      "match": {
+        "name": "v2CloneExact",
+        "class": "V2CloneCarrierB"
+      },
+      "severity": "required",
+      "unique": true,
+      "clones": {
+        "mode": "fragment",
+        "group_with": [
+          "v2CloneExact"
+        ],
+        "not_grouped_with": [
+          "correctnessLeaf"
+        ]
+      }
+    },
+    "v2SemanticLedger": {
+      "match": {
+        "name": "reconcileChargebackLedger",
+        "class": "CorrectnessHarness"
+      },
+      "severity": "required",
+      "unique": true,
+      "exact_callees": [
+        "archiveChargebackAudit"
+      ],
+      "semantic": {
+        "query": "reconcile chargeback ledger",
+        "top3_contains": "reconcileChargebackLedger",
+        "neighbor_names": [
+          "archiveChargebackAudit"
+        ]
+      },
+      "review": {
+        "file": "src/main/java/com/example/ecommerce/correctness/CorrectnessHarness.java",
+        "find": "return 42;",
+        "replace": "return 43;",
+        "must_contain": [
+          "correctnessMid"
+        ]
+      }
+    },
+    "tier1_lexical_binding_helper": {
+      "match": {
+        "name": "binding_helper",
+        "file": "correctness/BindingTargets.java"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "binding_helper",
+        "file_suffix": "correctness/BindingTargets.java",
+        "language": "java"
+      }
+    },
+    "tier1_lexical_binding_parameter": {
+      "match": {
+        "name": "binding_parameter",
+        "file": "correctness/BindingTargets.java"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "binding_parameter",
+        "file_suffix": "correctness/BindingTargets.java",
+        "language": "java"
+      },
+      "exact_callees": []
+    },
+    "tier1_lexical_binding_local": {
+      "match": {
+        "name": "binding_local",
+        "file": "correctness/BindingTargets.java"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "binding_local",
+        "file_suffix": "correctness/BindingTargets.java",
+        "language": "java"
+      },
+      "exact_callees": []
+    },
+    "tier1_lexical_binding_direct": {
+      "match": {
+        "name": "binding_direct",
+        "file": "correctness/BindingTargets.java"
+      },
+      "severity": "required",
+      "unique": true,
+      "identity": {
+        "exact_name": "binding_direct",
+        "file_suffix": "correctness/BindingTargets.java",
+        "language": "java"
+      },
+      "exact_callees": [
+        "binding_helper"
+      ]
+    }
+  },
+  "dead_code": {
+    "severity": "required",
+    "entry_point": "correctnessRoot",
+    "reachable_with_entry_point": ["correctnessRoot", "correctnessMid", "correctnessLeaf"],
+    "must_contain": [
+      {
+        "name": "correctnessRoot",
+        "kind": "unreferenced_function",
+        "confidence": "low",
+        "file": "CorrectnessHarness.java"
+      },
+      {
+        "name": "correctnessDiamond",
+        "kind": "unreferenced_function",
+        "confidence": "low"
+      }
+    ],
+    "must_not_contain": [
+      "main",
+      "listAll",
+      "correctnessMid",
+      "correctnessLeaf"
+    ]
+  },
+  "invariants": {
+    "B1_blast_vs_calls": {
+      "enabled": true,
+      "severity": "required",
+      "symbols": [
+        "correctnessLeaf",
+        "correctnessMid",
+        "cartServiceClearCart",
+        "correctnessShared"
+      ]
+    },
+    "B2_gql_calls_nonzero": {
+      "enabled": true,
+      "severity": "required"
+    },
+    "B5_inspect_cfg_present": {
+      "enabled": true,
+      "severity": "required",
+      "symbols": [
+        "correctnessRoot",
+        "correctnessMid",
+        "correctnessLeaf"
+      ]
+    },
+    "B6_cfg_calls_subset_of_calls_edges": {
+      "enabled": true,
+      "severity": "required",
+      "symbols": [
+        "correctnessRoot",
+        "correctnessMid"
+      ]
+    },
+    "B7_pdg_lines_subset_cfg": {
+      "enabled": true,
+      "severity": "required",
+      "symbols": [
+        "correctnessRoot",
+        "correctnessMid",
+        "correctnessLeaf"
+      ]
+    },
+    "B8_dom_blocks_match_cfg": {
+      "enabled": true,
+      "severity": "required",
+      "symbols": [
+        "correctnessRoot",
+        "correctnessMid",
+        "correctnessLeaf"
+      ]
+    },
+    "B9_blast_target_name": {
+      "enabled": true,
+      "severity": "required",
+      "symbols": [
+        "correctnessRoot",
+        "correctnessMid",
+        "correctnessLeaf"
+      ]
+    }
+  },
+  "analytics": {
+    "severity": "required",
+    "root": "correctnessRoot",
+    "mid": "correctnessMid",
+    "leaf": "correctnessLeaf",
+    "separate": [
+      "cliqueAlphaA",
+      "cliqueBetaA"
+    ]
+  }
+}

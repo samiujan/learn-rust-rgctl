@@ -1,0 +1,27 @@
+# Rust build artifacts
+target/
+**/target/
+
+# rgctl index state — regenerated, not source.
+# To rebuild: cd fixtures/ecommerce-java && rgctl discover .
+# The fixture's 66 .java sources ARE tracked; only the derived snapshot is ignored.
+fixtures/ecommerce-java/.rgctl/
+**/.rgctl-diff/
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[co]
+
+# Local scratch — anything you want to try without committing
+scratch/
+
+# NOTE: deliberately NOT ignored:
+#   Cargo.lock          — pins the exact deps the exercises were verified against
+#   fixtures/logs/      — the raw stdout/stderr that fixtures/REPORT.md cites as evidence
+#   fixtures/expected/  — small, and the "ground truth" JSON the exercises diff against

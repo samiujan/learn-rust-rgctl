@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "command": "status",
+  "status": "ok",
+  "repo": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java",
+  "snapshot": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/.rgctl/graph.snapshot.bin",
+  "digest": "5a4d389eb2c7b74fa3c75b830e7657869cd0e9d62512166ef53d2915e29f4b48",
+  "nodes": 1520,
+  "edges": 3942,
+  "index_current": true,
+  "dirty_files": 0,
+  "files_added": 0,
+  "files_changed": 0,
+  "files_deleted": 0,
+  "watcher_alive": false,
+  "update_queue_pending": 0,
+  "capabilities": {
+    "structural_graph": {
+      "ready": true,
+      "path": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/.rgctl/graph.snapshot.bin",
+      "unlock_command": "rgctl discover"
+    },
+    "cfg_cpg": {
+      "ready": false,
+      "cpg_overlay": false,
+      "ast_skeleton": false,
+      "unlock_command": "rgctl discover --with-cfg"
+    },
+    "semantic_index": {
+      "ready": false,
+      "unlock_command": "rgctl semantic index"
+    },
+    "agent_skills": {
+      "installed_hosts": [],
+      "unlock_command": "rgctl install --skill"
+    }
+  }
+}

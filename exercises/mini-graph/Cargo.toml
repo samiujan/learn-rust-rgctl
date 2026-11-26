@@ -1,0 +1,10 @@
+[package]
+name = "mini-graph"
+version = "0.1.0"
+edition = "2021"
+description = "Capstone: build your own knowledge graph from rgctl's JSON and check your blast radius against rgctl's."
+publish = false
+
+[dependencies]
+# serde_json is the only dependency. It is already in the local cargo cache, so this builds offline.
+serde_json = "1"

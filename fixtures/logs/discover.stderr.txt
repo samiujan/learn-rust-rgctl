@@ -1,0 +1,2 @@
+[>] rgctl discover
+[✓] rgctl discover finished in 982ms

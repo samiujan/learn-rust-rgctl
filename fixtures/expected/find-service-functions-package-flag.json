@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "returned": 0,
+  "total": 0,
+  "package": {
+    "input": "com.example.ecommerce.service",
+    "ecosystem": "PyPI",
+    "name": "com.example.ecommerce.service",
+    "import_prefixes": [
+      "com.example.ecommerce.service"
+    ],
+    "runtime_bundled": false,
+    "honesty": "PyPI name → import heuristic (hyphens → underscores); verify for namespace packages"
+  },
+  "bundled_presence": {
+    "present": null,
+    "honesty": "Zero import hits for package — run `deps check --include-jars` before treating the library as absent"
+  }
+}

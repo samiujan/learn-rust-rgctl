@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "callers": [
+    {
+      "name": "checkout",
+      "qualified_name": "com.example.ecommerce.service.OrderService.checkout",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/OrderService.java",
+      "line": 49,
+      "start_byte": 1781,
+      "end_byte": 3400,
+      "name_start_byte": 1816,
+      "name_end_byte": 1824,
+      "id": "902d7d6b-4aaa-5cab-994b-485f8f10a762"
+    }
+  ],
+  "total": 1
+}

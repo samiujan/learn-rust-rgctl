@@ -1,0 +1,154 @@
+{
+  "schema_version": 2,
+  "by": "type",
+  "counts": [
+    {
+      "key": "function",
+      "count": 369
+    },
+    {
+      "key": "class",
+      "count": 125
+    },
+    {
+      "key": "struct",
+      "count": 0
+    },
+    {
+      "key": "enum",
+      "count": 0
+    },
+    {
+      "key": "interface",
+      "count": 9
+    },
+    {
+      "key": "annotation",
+      "count": 41
+    },
+    {
+      "key": "module",
+      "count": 72
+    },
+    {
+      "key": "variable",
+      "count": 45
+    },
+    {
+      "key": "file",
+      "count": 73
+    },
+    {
+      "key": "configkey",
+      "count": 454
+    },
+    {
+      "key": "typealias",
+      "count": 0
+    },
+    {
+      "key": "macro",
+      "count": 0
+    },
+    {
+      "key": "import",
+      "count": 314
+    },
+    {
+      "key": "table",
+      "count": 0
+    },
+    {
+      "key": "dependency",
+      "count": 18
+    },
+    {
+      "key": "job",
+      "count": 0
+    },
+    {
+      "key": "buildstep",
+      "count": 0
+    },
+    {
+      "key": "ansibleplaybook",
+      "count": 0
+    },
+    {
+      "key": "ansibleplay",
+      "count": 0
+    },
+    {
+      "key": "ansibletask",
+      "count": 0
+    },
+    {
+      "key": "ansiblerole",
+      "count": 0
+    },
+    {
+      "key": "ansiblehandler",
+      "count": 0
+    },
+    {
+      "key": "ansiblevariable",
+      "count": 0
+    },
+    {
+      "key": "ansibletemplate",
+      "count": 0
+    },
+    {
+      "key": "chefcookbook",
+      "count": 0
+    },
+    {
+      "key": "chefrecipe",
+      "count": 0
+    },
+    {
+      "key": "chefresource",
+      "count": 0
+    },
+    {
+      "key": "chefattribute",
+      "count": 0
+    },
+    {
+      "key": "cheftemplate",
+      "count": 0
+    },
+    {
+      "key": "chefcustomresource",
+      "count": 0
+    },
+    {
+      "key": "puppetmodule",
+      "count": 0
+    },
+    {
+      "key": "puppetclass",
+      "count": 0
+    },
+    {
+      "key": "puppetdefinedtype",
+      "count": 0
+    },
+    {
+      "key": "puppetresource",
+      "count": 0
+    },
+    {
+      "key": "puppetvariable",
+      "count": 0
+    },
+    {
+      "key": "puppetfact",
+      "count": 0
+    },
+    {
+      "key": "puppetnode",
+      "count": 0
+    }
+  ]
+}

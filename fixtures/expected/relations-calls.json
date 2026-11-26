@@ -1,0 +1,601 @@
+{
+  "schema_version": 2,
+  "edges": [
+    {
+      "source": {
+        "name": "$lambda$0",
+        "qualified_name": "com.example.ecommerce.service.CartService.addItem.$lambda$0",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+        "line": 46,
+        "start_byte": 1664,
+        "end_byte": 1721,
+        "id": "d125ab49-2747-5128-9b82-d295886fb9ea"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getId",
+        "qualified_name": "com.example.ecommerce.entity.Product.getId",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/Product.java",
+        "line": 38,
+        "start_byte": 985,
+        "end_byte": 1019,
+        "name_start_byte": 997,
+        "name_end_byte": 1002,
+        "id": "548d2c15-f1b1-53d1-956f-fa8e34ad35c5"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "$lambda$0",
+        "qualified_name": "com.example.ecommerce.service.OrderService.checkout.$lambda$0",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/OrderService.java",
+        "line": 65,
+        "start_byte": 2418,
+        "end_byte": 2509,
+        "id": "b8a250f3-70cc-55a9-9c53-095347bfa3e5"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getName",
+        "qualified_name": "com.example.ecommerce.entity.Product.getName",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/Product.java",
+        "line": 40,
+        "start_byte": 1073,
+        "end_byte": 1113,
+        "name_start_byte": 1087,
+        "name_end_byte": 1094,
+        "id": "2d1e3e15-0331-5ef0-a9ba-83c7c5af4358"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "$lambda$0",
+        "qualified_name": "com.example.ecommerce.service.CartService.addItem.$lambda$0",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+        "line": 46,
+        "start_byte": 1664,
+        "end_byte": 1721,
+        "id": "d125ab49-2747-5128-9b82-d295886fb9ea"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getProduct",
+        "qualified_name": "com.example.ecommerce.entity.CartItem.getProduct",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/CartItem.java",
+        "line": 28,
+        "start_byte": 785,
+        "end_byte": 832,
+        "name_start_byte": 800,
+        "name_end_byte": 810,
+        "id": "177ae6c5-98ca-57a1-9555-482ebfec09ff"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "CoolstoreProductService",
+        "qualified_name": "com.example.ecommerce.coolstore.service.CoolstoreProductService.<init>",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/CoolstoreProductService.java",
+        "line": 18,
+        "start_byte": 537,
+        "end_byte": 947,
+        "name_start_byte": 544,
+        "name_end_byte": 567,
+        "id": "8a962217-0f82-5d21-a856-2a9f7aa00a46"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "seed",
+        "qualified_name": "com.example.ecommerce.coolstore.service.CoolstoreProductService.seed",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/CoolstoreProductService.java",
+        "line": 26,
+        "start_byte": 953,
+        "end_byte": 1097,
+        "name_start_byte": 966,
+        "name_end_byte": 970,
+        "id": "a59273b8-d58c-57b7-92d9-d385d1393eff"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "addShoppingCartItem",
+        "qualified_name": "com.example.ecommerce.coolstore.model.ShoppingCart.addShoppingCartItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/ShoppingCart.java",
+        "line": 34,
+        "start_byte": 1073,
+        "end_byte": 1214,
+        "name_start_byte": 1085,
+        "name_end_byte": 1104,
+        "id": "0ddab442-09f7-5105-a33e-a09984d2cb4e"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "dedupeCartItems",
+        "qualified_name": "com.example.ecommerce.coolstore.service.ShoppingCartService.dedupeCartItems",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/ShoppingCartService.java",
+        "line": 97,
+        "start_byte": 3438,
+        "end_byte": 4388,
+        "name_start_byte": 3468,
+        "name_end_byte": 3483,
+        "id": "a14c4c43-b7f3-5b24-9fd5-8cfacbb162ff"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getPrice",
+        "qualified_name": "com.example.ecommerce.coolstore.model.CatalogProduct.getPrice",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/CatalogProduct.java",
+        "line": 25,
+        "start_byte": 803,
+        "end_byte": 845,
+        "name_start_byte": 817,
+        "name_end_byte": 825,
+        "id": "17052829-1c79-5154-8553-1082d794f3ad"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getProduct",
+        "qualified_name": "com.example.ecommerce.coolstore.service.ShoppingCartService.getProduct",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/ShoppingCartService.java",
+        "line": 38,
+        "start_byte": 1297,
+        "end_byte": 1410,
+        "name_start_byte": 1319,
+        "name_end_byte": 1329,
+        "id": "448f7038-c28c-5703-8c35-9c9ed9083165"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getShoppingCart",
+        "qualified_name": "com.example.ecommerce.coolstore.service.ShoppingCartService.getShoppingCart",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/ShoppingCartService.java",
+        "line": 34,
+        "start_byte": 1168,
+        "end_byte": 1291,
+        "name_start_byte": 1188,
+        "name_end_byte": 1203,
+        "id": "fb5c5e67-a5db-5531-a0c8-ff151ce5c628"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getShoppingCartItemList",
+        "qualified_name": "com.example.ecommerce.coolstore.model.ShoppingCart.getShoppingCartItemList",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/ShoppingCart.java",
+        "line": 25,
+        "start_byte": 725,
+        "end_byte": 813,
+        "name_start_byte": 755,
+        "name_end_byte": 778,
+        "id": "a7fa79ef-4079-5641-8c18-c38801d26437"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "priceShoppingCart",
+        "qualified_name": "com.example.ecommerce.coolstore.service.ShoppingCartService.priceShoppingCart",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/ShoppingCartService.java",
+        "line": 52,
+        "start_byte": 1776,
+        "end_byte": 2804,
+        "name_start_byte": 1788,
+        "name_end_byte": 1805,
+        "id": "39bfe05e-c33a-5969-9349-b31f90534011"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "setPrice",
+        "qualified_name": "com.example.ecommerce.coolstore.model.ShoppingCartItem.setPrice",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/ShoppingCartItem.java",
+        "line": 12,
+        "start_byte": 287,
+        "end_byte": 345,
+        "name_start_byte": 299,
+        "name_end_byte": 307,
+        "id": "c9451018-ddce-5a08-bd99-76454a40c12c"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "setProduct",
+        "qualified_name": "com.example.ecommerce.coolstore.model.ShoppingCartItem.setProduct",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/ShoppingCartItem.java",
+        "line": 21,
+        "start_byte": 686,
+        "end_byte": 760,
+        "name_start_byte": 698,
+        "name_end_byte": 708,
+        "id": "fa977ec6-aae5-5bd5-b231-640d1c8bbd8e"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "setQuantity",
+        "qualified_name": "com.example.ecommerce.coolstore.model.ShoppingCartItem.setQuantity",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/ShoppingCartItem.java",
+        "line": 15,
+        "start_byte": 401,
+        "end_byte": 468,
+        "name_start_byte": 413,
+        "name_end_byte": 424,
+        "id": "91ffe39d-1bf8-5435-b884-e5f9b4e16a37"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "setShoppingCartItemList",
+        "qualified_name": "com.example.ecommerce.coolstore.model.ShoppingCart.setShoppingCartItemList",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/model/ShoppingCart.java",
+        "line": 26,
+        "start_byte": 818,
+        "end_byte": 964,
+        "name_start_byte": 830,
+        "name_end_byte": 853,
+        "id": "c10e29d8-8b3b-5134-bb05-915125e38e3a"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "addItem",
+        "qualified_name": "com.example.ecommerce.service.CartService.addItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+        "line": 36,
+        "start_byte": 1164,
+        "end_byte": 2159,
+        "name_start_byte": 1198,
+        "name_end_byte": 1205,
+        "id": "a6b3ada7-4b25-5d1e-9cf4-6f73c7de52e1"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "add",
+        "qualified_name": "com.example.ecommerce.coolstore.rest.CartEndpoint.add",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/rest/CartEndpoint.java",
+        "line": 37,
+        "start_byte": 1326,
+        "end_byte": 2180,
+        "name_start_byte": 1396,
+        "name_end_byte": 1399,
+        "id": "3a44c915-bf0c-5f49-a3fd-327a1ea43b7b"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "addItem",
+        "qualified_name": "com.example.ecommerce.controller.CartController.addItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/controller/CartController.java",
+        "line": 22,
+        "start_byte": 502,
+        "end_byte": 694,
+        "name_start_byte": 544,
+        "name_end_byte": 551,
+        "id": "715b2b2a-1c30-5fb0-a53d-f030e3a5d461"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "addItem",
+        "qualified_name": "com.example.ecommerce.controller.CartController.addItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/controller/CartController.java",
+        "line": 22,
+        "start_byte": 502,
+        "end_byte": 694,
+        "name_start_byte": 544,
+        "name_end_byte": 551,
+        "id": "715b2b2a-1c30-5fb0-a53d-f030e3a5d461"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "addItem",
+        "qualified_name": "com.example.ecommerce.service.CartService.addItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+        "line": 36,
+        "start_byte": 1164,
+        "end_byte": 2159,
+        "name_start_byte": 1198,
+        "name_end_byte": 1205,
+        "id": "a6b3ada7-4b25-5d1e-9cf4-6f73c7de52e1"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getInventory",
+        "qualified_name": "com.example.ecommerce.entity.Product.getInventory",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/Product.java",
+        "line": 50,
+        "start_byte": 1709,
+        "end_byte": 1762,
+        "name_start_byte": 1726,
+        "name_end_byte": 1738,
+        "id": "e5102818-e71c-50a5-a5b1-773e83d3a2cc"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "addItem",
+        "qualified_name": "com.example.ecommerce.service.CartService.addItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+        "line": 36,
+        "start_byte": 1164,
+        "end_byte": 2159,
+        "name_start_byte": 1198,
+        "name_end_byte": 1205,
+        "id": "a6b3ada7-4b25-5d1e-9cf4-6f73c7de52e1"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getItems",
+        "qualified_name": "com.example.ecommerce.entity.Cart.getItems",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/Cart.java",
+        "line": 26,
+        "start_byte": 718,
+        "end_byte": 768,
+        "name_start_byte": 740,
+        "name_end_byte": 748,
+        "id": "f29acb98-9dda-56ea-bd60-d87ed5ba12cb"
+      },
+      "hops": 1,
+      "occurrences": 1
+    },
+    {
+      "source": {
+        "name": "addItem",
+        "qualified_name": "com.example.ecommerce.service.CartService.addItem",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+        "line": 36,
+        "start_byte": 1164,
+        "end_byte": 2159,
+        "name_start_byte": 1198,
+        "name_end_byte": 1205,
+        "id": "a6b3ada7-4b25-5d1e-9cf4-6f73c7de52e1"
+      },
+      "edge": "calls",
+      "direction": "out",
+      "target": {
+        "name": "getName",
+        "qualified_name": "com.example.ecommerce.entity.Product.getName",
+        "type": "function",
+        "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/Product.java",
+        "line": 40,
+        "start_byte": 1073,
+        "end_byte": 1113,
+        "name_start_byte": 1087,
+        "name_end_byte": 1094,
+        "id": "2d1e3e15-0331-5ef0-a9ba-83c7c5af4358"
+      },
+      "hops": 1,
+      "occurrences": 1
+    }
+  ],
+  "returned": 20,
+  "total": 290
+}

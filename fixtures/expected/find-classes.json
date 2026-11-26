@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "returned": 10,
+  "total": 125,
+  "entities": [
+    {
+      "name": "JwtTokenProvider",
+      "qualified_name": "com.example.ecommerce.security.JwtTokenProvider",
+      "type": "class",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/security/JwtTokenProvider.java",
+      "line": 14,
+      "start_byte": 411,
+      "end_byte": 1794,
+      "name_start_byte": 435,
+      "name_end_byte": 451,
+      "id": "00a7dff2-b434-5b79-b71b-8060a4d64796"
+    },
+    {
+      "name": "Date",
+      "qualified_name": "java.util.Date",
+      "type": "class",
+      "file": "<external>",
+      "id": "04781909-d880-5429-a50b-8e41c616073a"
+    },
+    {
+      "name": "HttpStatus",
+      "qualified_name": "org.springframework.http.HttpStatus",
+      "type": "class",
+      "file": "<external>",
+      "id": "04f8f8da-7c24-5dc6-a69e-e8027547ba67"
+    },
+    {
+      "name": "ProductDto",
+      "qualified_name": "com.example.ecommerce.dto.ProductDto",
+      "type": "class",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/dto/ProductDto.java",
+      "line": 5,
+      "start_byte": 66,
+      "end_byte": 272,
+      "name_start_byte": 80,
+      "name_end_byte": 90,
+      "id": "05686e50-c683-5209-9f6e-b156d5b7a453"
+    },
+    {
+      "name": "HashMap",
+      "qualified_name": "java.util.HashMap",
+      "type": "class",
+      "file": "<external>",
+      "id": "0ba137f0-e552-50aa-8fde-0504ceb5b788"
+    },
+    {
+      "name": "CoolstoreProductService",
+      "qualified_name": "com.example.ecommerce.coolstore.service.CoolstoreProductService",
+      "type": "class",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/coolstore/service/CoolstoreProductService.java",
+      "line": 13,
+      "start_byte": 400,
+      "end_byte": 1400,
+      "name_start_byte": 422,
+      "name_end_byte": 445,
+      "id": "10415107-d497-5d29-a6dd-093ee0af64fd"
+    },
+    {
+      "name": "PasswordEncoder",
+      "qualified_name": "org.springframework.security.crypto.password.PasswordEncoder",
+      "type": "class",
+      "file": "<external>",
+      "id": "12d5688d-c77f-5064-979b-6ea3823e0e14"
+    },
+    {
+      "name": "BigDecimal",
+      "qualified_name": "java.math.BigDecimal",
+      "type": "class",
+      "file": "<external>",
+      "id": "1571081a-eca3-50ce-8771-2bee9d4d8f19"
+    },
+    {
+      "name": "HealthController",
+      "qualified_name": "com.example.ecommerce.controller.HealthController",
+      "type": "class",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/controller/HealthController.java",
+      "line": 8,
+      "start_byte": 189,
+      "end_byte": 353,
+      "name_start_byte": 218,
+      "name_end_byte": 234,
+      "id": "166b08a1-c866-5a7e-ba5c-97cf33246e6c"
+    },
+    {
+      "name": "Cart",
+      "qualified_name": "com.example.ecommerce.entity.Cart",
+      "type": "class",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/entity/Cart.java",
+      "line": 7,
+      "start_byte": 121,
+      "end_byte": 841,
+      "name_start_byte": 165,
+      "name_end_byte": 169,
+      "id": "17fed360-b487-5fcf-b632-4b8d47585296"
+    }
+  ]
+}

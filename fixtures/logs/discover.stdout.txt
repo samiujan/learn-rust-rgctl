@@ -1,0 +1,16 @@
+==> Analyzing: /Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java
+graph build sub-phase timings [3mresolution_index_secs[0m[2m=[0m0.000113375 [3mpass2_relation_resolution_secs[0m[2m=[0m0.007417333 [3mspill_and_columnar_secs[0m[2m=[0m0.017076208 [3mextract_read_cpu_secs[0m[2m=[0m0.022321411 [3mextract_parse_cpu_secs[0m[2m=[0m0.22506291 [3mextract_pass1_wall_secs[0m[2m=[0m0.02649121
+[✓] Indexed 72 files -> 1520 nodes, 3995 edges (0.1s)
+[✓] Analyzed 369 functions (avg complexity: 1.2, 1 high, 2 medium)
+[✓] Detected 1131 communities (modularity: 0.73)
+[*] Top hotspot: findAll (PageRank: 0.0051)
+[!] Found 22 circular dependencies
+[✓] Analysis complete
+[✓] Saved to .rgctl/ (0.2 MB total)
+[✓] Completed in 1.0s (peak 148 MB; ingest 147 MB, analysis 148 MB)
+
+[i] Next steps:
+   rgctl -f json find --type function --limit 20
+   rgctl -f json inventory --by type
+   rgctl -f json relations --edge calls --limit 20
+   rgctl slice <file> --line <N> --variable <VAR>

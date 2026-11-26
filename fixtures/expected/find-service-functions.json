@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "returned": 10,
+  "total": 53,
+  "entities": [
+    {
+      "name": "currentUser",
+      "qualified_name": "com.example.ecommerce.service.AuthService.currentUser",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/AuthService.java",
+      "line": 73,
+      "start_byte": 3262,
+      "end_byte": 3567,
+      "name_start_byte": 3274,
+      "name_end_byte": 3285,
+      "id": "01f777be-5136-5b60-9be2-57627a91bab8"
+    },
+    {
+      "name": "create",
+      "qualified_name": "com.example.ecommerce.service.ReviewService.create",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/ReviewService.java",
+      "line": 32,
+      "start_byte": 1103,
+      "end_byte": 1729,
+      "name_start_byte": 1139,
+      "name_end_byte": 1145,
+      "id": "045747bb-56c8-5d4b-9981-8b916c7fd4f3"
+    },
+    {
+      "name": "findMyOrders",
+      "qualified_name": "com.example.ecommerce.service.OrderService.findMyOrders",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/OrderService.java",
+      "line": 32,
+      "start_byte": 1151,
+      "end_byte": 1409,
+      "name_start_byte": 1209,
+      "name_end_byte": 1221,
+      "id": "0785e105-b3ec-57fa-8d7b-1c0fd4aeb8af"
+    },
+    {
+      "name": "findById",
+      "qualified_name": "com.example.ecommerce.service.CategoryService.findById",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CategoryService.java",
+      "line": 26,
+      "start_byte": 791,
+      "end_byte": 910,
+      "name_start_byte": 846,
+      "name_end_byte": 854,
+      "id": "0d3bbc34-a79e-5dea-9d9b-a0a414cf86a6"
+    },
+    {
+      "name": "CategoryService",
+      "qualified_name": "com.example.ecommerce.service.CategoryService.<init>",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CategoryService.java",
+      "line": 17,
+      "start_byte": 498,
+      "end_byte": 621,
+      "name_start_byte": 505,
+      "name_end_byte": 520,
+      "id": "1add8271-4528-5c37-9144-ec4ff7102752"
+    },
+    {
+      "name": "findByCategory",
+      "qualified_name": "com.example.ecommerce.service.ProductService.findByCategory",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/ProductService.java",
+      "line": 30,
+      "start_byte": 1003,
+      "end_byte": 1200,
+      "name_start_byte": 1063,
+      "name_end_byte": 1077,
+      "id": "1c3e0688-25dd-53f5-9287-a7ded9f9cd0d"
+    },
+    {
+      "name": "findByProduct",
+      "qualified_name": "com.example.ecommerce.service.ReviewService.findByProduct",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/ReviewService.java",
+      "line": 26,
+      "start_byte": 860,
+      "end_byte": 1097,
+      "name_start_byte": 919,
+      "name_end_byte": 932,
+      "id": "24f8305f-6481-55cd-bb1f-505ab60de753"
+    },
+    {
+      "name": "findByProductId",
+      "qualified_name": "com.example.ecommerce.service.InventoryService.findByProductId",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/InventoryService.java",
+      "line": 29,
+      "start_byte": 975,
+      "end_byte": 1119,
+      "name_start_byte": 1031,
+      "name_end_byte": 1046,
+      "id": "308fc355-e8ee-57e7-a67e-aa7db2723c49"
+    },
+    {
+      "name": "findById",
+      "qualified_name": "com.example.ecommerce.service.OrderService.findById",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/OrderService.java",
+      "line": 39,
+      "start_byte": 1415,
+      "end_byte": 1775,
+      "name_start_byte": 1467,
+      "name_end_byte": 1475,
+      "id": "3459a3c8-b84f-5dea-953f-ce6d2ae8f98c"
+    },
+    {
+      "name": "toDto",
+      "qualified_name": "com.example.ecommerce.service.CartService.toDto",
+      "type": "function",
+      "file": "/Users/sami/code/rgctl-workspace/learning/fixtures/ecommerce-java/src/main/java/com/example/ecommerce/service/CartService.java",
+      "line": 100,
+      "start_byte": 3453,
+      "end_byte": 4165,
+      "name_start_byte": 3469,
+      "name_end_byte": 3474,
+      "id": "3afa46eb-382e-5a14-8949-2bf1b6f6c760"
+    }
+  ]
+}
